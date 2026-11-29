@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="auditor-ibs-cbs · Verde Terminal cover" width="100%" />
+</p>
+
 **🇧🇷 Português** | [🇺🇸 English](README.en.md)
 
 # Auditor IBS/CBS: confira suas notas fiscais para a reforma tributária

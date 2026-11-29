@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="auditor-ibs-cbs · Verde Terminal cover" width="100%" />
+</p>
+
 [🇧🇷 Português](README.md) | **🇺🇸 English**
 
 # IBS/CBS Auditor: NF-e validator for the Brazil tax reform
