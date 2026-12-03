@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.svg" alt="auditor-ibs-cbs" width="100%"></p>
+
 **🇧🇷 Português** | [🇺🇸 English](README.en.md)
 
 # Auditor IBS/CBS: confira suas notas fiscais para a reforma tributária

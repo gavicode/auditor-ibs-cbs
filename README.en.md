@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.svg" alt="auditor-ibs-cbs" width="100%"></p>
+
 [🇧🇷 Português](README.md) | **🇺🇸 English**
 
 # IBS/CBS Auditor: NF-e validator for the Brazil tax reform
