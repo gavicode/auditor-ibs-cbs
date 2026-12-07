@@ -16,6 +16,6 @@
   "keywords": ["reforma tributaria", "ibs", "cbs", "nfe", "nfce", "cte", "nfse", "cclasstrib", "ncm", "nota fiscal"],
   "author": "Gabriel Souza",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/gavicoding/auditor-ibs-cbs.git" },
-  "homepage": "https://gavicoding.github.io/auditor-ibs-cbs/"
+  "repository": { "type": "git", "url": "git+https://github.com/gavicode/auditor-ibs-cbs.git" },
+  "homepage": "https://gavicode.github.io/auditor-ibs-cbs/"
 }

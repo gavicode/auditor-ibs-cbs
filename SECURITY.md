@@ -1,6 +1,6 @@
 # Segurança
 
-Se encontrar uma falha de segurança (por exemplo, um XML que faça o leitor travar, consumir memória sem limite ou executar algo), **não abra uma issue pública**. Use o [relato privado de vulnerabilidade do GitHub](https://github.com/gavicoding/auditor-ibs-cbs/security/advisories/new).
+Se encontrar uma falha de segurança (por exemplo, um XML que faça o leitor travar, consumir memória sem limite ou executar algo), **não abra uma issue pública**. Use o [relato privado de vulnerabilidade do GitHub](https://github.com/gavicode/auditor-ibs-cbs/security/advisories/new).
 
 Proteções que já existem:
 

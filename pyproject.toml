@@ -27,8 +27,8 @@ dev = ["pytest>=8", "ruff>=0.6", "xmlschema>=3.4"]
 auditor-ibs-cbs = "auditor_ibs_cbs.cli:main"
 
 [project.urls]
-Homepage = "https://gavicoding.github.io/auditor-ibs-cbs/"
-Source = "https://github.com/gavicoding/auditor-ibs-cbs"
+Homepage = "https://gavicode.github.io/auditor-ibs-cbs/"
+Source = "https://github.com/gavicode/auditor-ibs-cbs"
 
 [tool.setuptools.packages.find]
 where = ["src"]

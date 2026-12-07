@@ -6,8 +6,8 @@
 
 # IBS/CBS Auditor: NF-e validator for the Brazil tax reform
 
-[![CI](https://github.com/gavicoding/auditor-ibs-cbs/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/auditor-ibs-cbs/actions/workflows/ci.yml)
-[![Use in the browser](https://img.shields.io/badge/use%20in%20the%20browser-free-1a7f5a)](https://gavicoding.github.io/auditor-ibs-cbs/)
+[![CI](https://github.com/gavicode/auditor-ibs-cbs/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/auditor-ibs-cbs/actions/workflows/ci.yml)
+[![Use in the browser](https://img.shields.io/badge/use%20in%20the%20browser-free-1a7f5a)](https://gavicode.github.io/auditor-ibs-cbs/)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -21,7 +21,7 @@ Brazil's consumption tax reform introduced a dual VAT made of two new taxes, **I
 
 This tool reads the XML files, one or thousands at a time, and tells you **what is wrong, on which item, how to fix it and which SEFAZ rejection it causes**. Each finding cites the rule and page of the official technical note (NT 2025.002-RTC v1.53).
 
-👉 **[Use it in the browser](https://gavicoding.github.io/auditor-ibs-cbs/)**: nothing leaves your computer.
+👉 **[Use it in the browser](https://gavicode.github.io/auditor-ibs-cbs/)**: nothing leaves your computer.
 
 **Documents:** NF-e, NFC-e, CT-e, CT-e OS, BP-e, NF3-e and national NFS-e.
 

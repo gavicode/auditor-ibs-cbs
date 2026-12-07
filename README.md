@@ -6,8 +6,8 @@
 
 # Auditor IBS/CBS: confira suas notas fiscais para a reforma tributária
 
-[![CI](https://github.com/gavicoding/auditor-ibs-cbs/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/auditor-ibs-cbs/actions/workflows/ci.yml)
-[![Usar no navegador](https://img.shields.io/badge/usar%20no%20navegador-gr%C3%A1tis-1a7f5a)](https://gavicoding.github.io/auditor-ibs-cbs/)
+[![CI](https://github.com/gavicode/auditor-ibs-cbs/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/auditor-ibs-cbs/actions/workflows/ci.yml)
+[![Usar no navegador](https://img.shields.io/badge/usar%20no%20navegador-gr%C3%A1tis-1a7f5a)](https://gavicode.github.io/auditor-ibs-cbs/)
 ![NT](https://img.shields.io/badge/NT%202025.002--RTC-v1.53-0969da)
 ![Python](https://img.shields.io/badge/python-3.10%20a%203.13-blue)
 ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-0-brightgreen)
@@ -17,7 +17,7 @@ Desde 2026 a nota fiscal eletrônica (NF-e, NFC-e) e os demais documentos fiscai
 
 O **Auditor IBS/CBS** lê os XMLs, um ou milhares de uma vez, e diz **o que está errado, em qual item, como corrigir e qual rejeição da SEFAZ isso causa**, citando a regra e a página da nota técnica oficial.
 
-👉 **[Usar agora no navegador](https://gavicoding.github.io/auditor-ibs-cbs/)**: arraste os XMLs ou um .zip. **Nada sai do seu computador.**
+👉 **[Usar agora no navegador](https://gavicode.github.io/auditor-ibs-cbs/)**: arraste os XMLs ou um .zip. **Nada sai do seu computador.**
 
 **Documentos:** NF-e, NFC-e, CT-e, CT-e OS, BP-e, NF3-e e NFS-e nacional.
 **Base normativa:** NT 2025.002-RTC v1.53 (out/2026) e tabelas oficiais da calculadora da Receita Federal (base V0073).
@@ -40,13 +40,13 @@ O **Auditor IBS/CBS** lê os XMLs, um ou milhares de uma vez, e diz **o que est�
 
 | Forma | Para quem | Como |
 | :--- | :--- | :--- |
-| **Página web** | Contador, analista fiscal, qualquer pessoa | [gavicoding.github.io/auditor-ibs-cbs](https://gavicoding.github.io/auditor-ibs-cbs/) |
-| **Programa para Windows (.exe)** | Quem não quer instalar nada | baixe `auditor-ibs-cbs.exe` na [página de versões](https://github.com/gavicoding/auditor-ibs-cbs/releases) |
-| **Linha de comando e biblioteca Python** | Devs, automações, CI | `pip install git+https://github.com/gavicoding/auditor-ibs-cbs.git` |
+| **Página web** | Contador, analista fiscal, qualquer pessoa | [gavicode.github.io/auditor-ibs-cbs](https://gavicode.github.io/auditor-ibs-cbs/) |
+| **Programa para Windows (.exe)** | Quem não quer instalar nada | baixe `auditor-ibs-cbs.exe` na [página de versões](https://github.com/gavicode/auditor-ibs-cbs/releases) |
+| **Linha de comando e biblioteca Python** | Devs, automações, CI | `pip install git+https://github.com/gavicode/auditor-ibs-cbs.git` |
 | **API local (HTTP) e Docker** | Qualquer linguagem: Delphi, C#, Java, PHP, Node | `auditor-ibs-cbs servir` ou `docker run -p 127.0.0.1:8080:8080 ...` |
-| **Pacote JavaScript** | ERPs web, Node e TypeScript | `npm install github:gavicoding/auditor-ibs-cbs` |
+| **Pacote JavaScript** | ERPs web, Node e TypeScript | `npm install github:gavicode/auditor-ibs-cbs` |
 | **Pacote SQL** | Dentro do banco do ERP: SQL Server, PostgreSQL, MySQL, SQLite | scripts em [`sql/`](sql/) |
-| **GitHub Action** | Testar o emissor a cada mudança | `uses: gavicoding/auditor-ibs-cbs@v1` |
+| **GitHub Action** | Testar o emissor a cada mudança | `uses: gavicode/auditor-ibs-cbs@v1` |
 
 Todas as formas usam as mesmas tabelas e as mesmas regras. As versões Python e JavaScript são comparadas em milhares de documentos aleatórios a cada mudança, e o pacote SQL roda num PostgreSQL 16, MySQL 8 e SQL Server 2022 de verdade no CI, com resultado conferido contra o Python.
 
@@ -99,7 +99,7 @@ Confere CST e cClassTrib (existência, vigência, par e documento) e NCM × cCla
 ### GitHub Action
 
 ```yaml
-- uses: gavicoding/auditor-ibs-cbs@v1
+- uses: gavicode/auditor-ibs-cbs@v1
   with:
     caminho: testes/notas-geradas/
     falhar-em: erro
@@ -173,7 +173,7 @@ Veja o [ROADMAP](ROADMAP.md): Imposto Seletivo (2027), conferência da alíquota
 
 ## Contribuir
 
-[Abra uma issue](https://github.com/gavicoding/auditor-ibs-cbs/issues/new/choose) para falso alarme, caso não coberto ou explicação confusa. **Nunca anexe XMLs reais.** Veja o [guia de contribuição](CONTRIBUTING.md).
+[Abra uma issue](https://github.com/gavicode/auditor-ibs-cbs/issues/new/choose) para falso alarme, caso não coberto ou explicação confusa. **Nunca anexe XMLs reais.** Veja o [guia de contribuição](CONTRIBUTING.md).
 
 ## Desenvolvimento
 

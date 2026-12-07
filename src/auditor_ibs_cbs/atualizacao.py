@@ -12,7 +12,7 @@ import os
 import urllib.request
 from pathlib import Path
 
-BASE = "https://raw.githubusercontent.com/gavicoding/auditor-ibs-cbs/main/src/auditor_ibs_cbs/dados/"
+BASE = "https://raw.githubusercontent.com/gavicode/auditor-ibs-cbs/main/src/auditor_ibs_cbs/dados/"
 ARQUIVOS = ("tabelas-rtc.json", "ncm.json")
 LIMITE = 10 * 1024 * 1024
 FONTE_OFICIAL = "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular"
